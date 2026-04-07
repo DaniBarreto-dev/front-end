@@ -1,15 +1,13 @@
 let texto = "Olá, mundo!";
 console.log(texto.length);
 console.log(texto[0]);
-console.log(texto[10]);
+console.log(texto[7]);
+console.log(texto[12]);
 
-let nome = "Beatriz Rocha";
-console.log(nome.split(" ").map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1).toLowerCase()));
+let nome = "João";
+console.log(nome.split(' ').map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1).toLowerCase()).join(' '));
 
-let frase = "Aprender JavaScript é divertido!";
-console.log(frase.includes("JavaScript"));
+let frase = "JavaScript é uma linguagem de programação.";
+console.log(frase.replace("JavaScript"));
 
-console.log("HTML é fácil".replaceAll("HTML","JavaScript"));
-
-let textoSujo = "   Olá,       mundo!   ";
-console.log(textoSujo.trim());
+console.log("HTML é facil".replaceAll("HTML", "CSS"));
